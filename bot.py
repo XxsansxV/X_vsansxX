@@ -172,7 +172,7 @@ async def help(interaction: discord.Interaction):
 
 @bot.tree.command(name="racingintothenight", description="Prints the whole romaji lyrics for yoru ni kakeru by yoasobi.")
 async def racingintothenight(interaction: discord.Interaction):
-    print("""            
+    await interaction.response.send_message("""            
 Shizumu yō ni tokete yuku yō ni
 Futaridake no sora ga hirogaru yoru ni
 
