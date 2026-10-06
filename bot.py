@@ -170,5 +170,81 @@ async def help(interaction: discord.Interaction):
     )
     await interaction.response.send_message(embed=embed)
 
+@bot.tree.command(name="racingintothenight", description="Prints the whole romaji lyrics for yoru ni kakeru by yoasobi.")
+async def racingintothenight(interaction: discord.Interaction):
+    print("""            
+Shizumu yō ni tokete yuku yō ni
+Futaridake no sora ga hirogaru yoru ni
+
+Sayonara dakedatta
+Sono hitokoto de subete ga wakatta
+Hi ga shizumi dashita sora to kimi no sugata
+Fensu-goshi ni kasanatte ita
+
+Hajimete atta hi kara
+Boku no kokoro no subete o ubatta
+Doko ka hakanai kūki o matou kimi wa
+Sabishī me o shi teta nda
+
+Itsu datte chikkutakku to
+Naru sekai de nando datte sa
+Fureru kokoronai kotoba urusai
+Koe ni namida ga kobore-sōde mo
+Arikitarina yorokobi kitto
+Futarinara mitsuke rareru
+
+Sawagashī hibi ni waraenai kimi ni
+Omoitsuku kagiri mabushii asu wo
+Akenai yoru ni ochite yuku mae ni
+Boku no te o tsukan de hora
+
+Wasurete shimaitakute tojikometa hibi mo
+Dakishimeta nukumori de tokasukara
+Kowakunai yo itsuka higanoboru made
+Futari de iyou
+
+Kimi ni shika mienai
+Nanika o mitsumeru kimi ga kiraida
+Mitorete iru ka no yōna koi suru yōna
+Son'na kao ga kiraida
+
+Shinjite itaikedo shinji renai koto
+Son'na no dō shitatte kitto
+Korekara datte ikutsu moatte
+Sono tanbi okotte naite iku no
+Soredemo kitto itsuka wa kitto
+Bokura wa kitto wakari aeru-sa
+Shinji teru yo
+
+Mōiyada tte tsukareta n datte
+Gamushara ni sashinobeta boku no te o furiharau kimi
+Mōiyada tte tsukaretayo nante
+Hontōha boku mo iitai nda
+
+Ah, hora mata chikkutakku to
+Naru sekai de nando datte sa
+Kimi no tame ni yōi shita kotoba dore mo todokanai
+Owari ni shitaida nante sa
+Tsura rete kotoba ni shita toki
+Kimi wa hajimete waratta
+
+Sawagashī hibi ni waraenaku natte ita
+Boku no meniutsuru kimi wa kireida
+Akenai yoru ni koboreta namida mo
+Kimi no egao ni tokete iku
+
+Kawaranai hibi ni naiteita boku o
+Kimi wa yasashiku owari e to sasou
+Shizumu yō ni tokete yuku yō ni
+Shimitsuita kiri ga hareru
+
+Wasurete shimaitakute tojikometa hibi ni
+Sashinobete kureta kimi no tewotoru
+Suzushī kaze ga sora o oyogu yō ni
+Ima fukinukete iku
+Tsunaida te o hanasanaide yo
+Futari ima yoru ni kakedashite iku
+""")
+
 
 bot.run(TOKEN)
