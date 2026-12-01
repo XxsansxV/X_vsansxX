@@ -16,3 +16,6 @@ There's no mission or goals other than to play around and have fun.
 | `eightball {question}` | Self-explanatory. from the available eightball responses, print one out as a response to the question. |
 | `help` | Prints the help message for the bot. Prints commands and their descriptions (This one is self-generating and procedural, meaning a new command registered via bot.tree automatically updates it here. Neat, huh? ;>) |
 | `racingintothenight` | Prints romaji lyrics for the song Yoru Ni Kakeru by YOASOBI. Easily best feature (joke) |  
+
+## If you wanna use it for whatever reason
+this is licensed under the **MIT License**. Ok bye
