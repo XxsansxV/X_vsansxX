@@ -20,5 +20,8 @@ There's no mission or goals other than to play around and have fun.
 ## Docker note
 the container as stated in `Dockerfile` makes the container with the name x_vsansxx. `docker_start.sh` handles git pulling, docker build and start. link it to the root of the vps for convenience :>
 
+## Scripts note
+Run the scripts in `scripts` from the project root, NOT from within the dir.
+
 ## If you wanna use it for whatever reason
 this is licensed under the **MIT License**. Ok bye
