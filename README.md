@@ -17,5 +17,8 @@ There's no mission or goals other than to play around and have fun.
 | `help` | Prints the help message for the bot. Prints commands and their descriptions (This one is self-generating and procedural, meaning a new command registered via bot.tree automatically updates it here. Neat, huh? ;>) |
 | `racingintothenight` | Prints romaji lyrics for the song Yoru Ni Kakeru by YOASOBI. Easily best feature (joke) |  
 
+## Docker note
+the container as stated in `Dockerfile` makes the container with the name x_vsansxx. `docker_start.sh` handles git pulling, docker build and start. link it to the root of the vps for convenience :>
+
 ## If you wanna use it for whatever reason
 this is licensed under the **MIT License**. Ok bye
